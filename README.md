@@ -20,7 +20,7 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
 
 <div align="center">
 
-<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-3%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
+<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
 <a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-2%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
@@ -49,7 +49,12 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p>Gestão de consumo e custos do Plano de Logística Sustentável: papel, água, energia, telefonia, resíduos e mais, com meta, variação e séries mensal e anual.</p>
       <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/ESG-2E7D32?style=flat"/> <img src="https://img.shields.io/badge/Metas-F57C00?style=flat"/></p>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="paineis/painel-estrategico/README.md"><img src="paineis/painel-estrategico/img/01-visao-geral.png" width="100%" alt="Painel Estratégico"/></a>
+      <h3>🎯 <a href="paineis/painel-estrategico/README.md">Painel Estratégico | Desempenho Judicial</a></h3>
+      <p>Velocímetro de cumprimento que reage aos filtros, 10 KPIs estratégicos, evolução da taxa de congestionamento, ranking de unidades, Metas Nacionais do CNJ e farol por indicador.</p>
+      <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/Metas%20CNJ-0B5D3F?style=flat"/> <img src="https://img.shields.io/badge/Farol-F57C00?style=flat"/></p>
+    </td>
   </tr>
 </table>
 
