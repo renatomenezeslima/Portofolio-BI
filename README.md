@@ -40,10 +40,11 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p>Gestão de consumo e custos do Plano de Logística Sustentável: papel, água, energia, telefonia, resíduos e mais, com meta, variação e séries mensal e anual.</p>
       <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/ESG-2E7D32?style=flat"/> <img src="https://img.shields.io/badge/Metas-F57C00?style=flat"/></p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <br/><br/><br/>
-      <h3>🚧 Próximo painel</h3>
-      <p><i>Em breve</i></p>
+    <td width="50%" valign="top">
+      <a href="paineis/gestao-a-vista-seguradora/README.md"><img src="paineis/gestao-a-vista-seguradora/img/03-indicadores-financeiros.png" width="100%" alt="Gestão à Vista - Seguradora"/></a>
+      <h3>📊 <a href="paineis/gestao-a-vista-seguradora/README.md">Gestão à Vista | Seguradora</a></h3>
+      <p>Painel executivo em Power BI: sinistralidade, prêmio, sinistro, orçado × realizado, farol de atingimento e navegação estilo aplicativo. Com modelo de dados e medidas DAX documentados.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat"/></p>
     </td>
   </tr>
 </table>
