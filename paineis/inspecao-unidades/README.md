@@ -34,6 +34,26 @@ Um aplicativo em **Qlik Sense** que mostra os indicadores da inspeção em duas 
 
 Cada número pode ser **explicado e auditado**: o usuário clica no cartão e o painel mostra a definição, a composição do valor e **a lista de registros que formam o total**.
 
+### 🖱️ KPIs clicáveis: um clique, todo o painel no mesmo indicador
+
+Cada cartão de KPI funciona como um **botão de seleção**. Quando o usuário clica em um KPI:
+
+1. o cartão fica **destacado** com a borda azul;
+2. o cabeçalho e o texto **"O que é este valor?"** passam a mostrar esse indicador;
+3. o painel **direciona para os objetos de detalhe**: evolução histórica, composição por órgão julgador, composição por parcela e lista de registros;
+4. **todos esses objetos passam a mostrar o mesmo indicador, com os mesmos valores.** Se o cartão mostra 94.837, o total da evolução, a soma das barras e o total da tabela de registros também mostram 94.837.
+
+Assim o usuário nunca compara números de indicadores diferentes por engano, e cada valor pode ser conferido de ponta a ponta. O botão **"Limpar seleção do KPI"** volta para a visão geral.
+
+```
+ Clique no KPI ──► Cartão destacado
+                   ├─► Cabeçalho e "O que é este valor?"
+                   ├─► Evolução histórica       (mesmo total)
+                   ├─► Composição por órgão     (soma = cartão)
+                   ├─► Composição por parcela   (soma = cartão)
+                   └─► Registros que compõem    (total = cartão)
+```
+
 ---
 
 ## 📊 Visão Geral
@@ -46,6 +66,7 @@ Cada número pode ser **explicado e auditado**: o usuário clica no cartão e o 
 | **Filtros** | Grau de jurisdição, unidade judiciária, ano e data da fotografia, gabinete |
 | **"O que é este valor?"** | Explica em texto o indicador clicado, com a fórmula (ex.: Item 10.2 = 10.3 + 10.4) |
 | **Legenda de cores** | 🟢 favorável · 🔴 desfavorável · 🟡 atenção. A regra muda por indicador: para estoque, subir é ruim |
+| **Cartões clicáveis** | Clicar em qualquer KPI seleciona o indicador e sincroniza todos os objetos de detalhe com o mesmo valor |
 | **Faixa "Inspeção 2025"** | 6 cartões de referência com variação contra a fotografia anterior e o item de origem |
 | **Faixa "Cálculo 2026"** | 8 cartões calculados direto na fonte, comparando a fotografia atual com a anterior |
 
@@ -123,6 +144,7 @@ O app tem um **menu lateral fixo**, e cada botão leva para uma página específ
 
 ## ⚙️ Destaques técnicos
 
+- **KPIs clicáveis e objetos sincronizados:** um clique no cartão leva para os objetos de detalhe, e todos passam a mostrar o mesmo indicador com os mesmos valores (variável de seleção + expressões dinâmicas).
 - **Dois modelos lado a lado:** referência dos painéis antigos × novo cálculo em homologação, sem misturar regras.
 - **Fotografias (snapshots)** com comparação automática entre a data atual e a anterior.
 - **Cores com regra por indicador:** a mesma subida pode ser favorável (baixados) ou desfavorável (acervo).
