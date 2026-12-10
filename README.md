@@ -21,7 +21,7 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
 <div align="center">
 
 <a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
-<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-2%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
+<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-3%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
 
@@ -74,6 +74,15 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p>Painel executivo em Power BI: sinistralidade, prêmio, sinistro, orçado × realizado, farol de atingimento e navegação estilo aplicativo. Com modelo de dados e medidas DAX documentados.</p>
       <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat"/></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="paineis/vendas-plano-saude/README.md"><img src="paineis/vendas-plano-saude/img/01-visao-comercial.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
+      <h3>🩺 <a href="paineis/vendas-plano-saude/README.md">Vendas de Planos de Saúde | VidaPlena</a></h3>
+      <p>Metas e ranking de vendedores, pódio, funil comercial, pirâmide etária das vidas, ticket por faixa ANS, canais, cidades e cancelamento precoce. Com modelo estrela e mais de 40 medidas DAX.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/></p>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 

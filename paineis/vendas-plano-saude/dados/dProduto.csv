@@ -1,0 +1,13 @@
+id_produto,produto,linha,acomodacao,coparticipacao,abrangencia,fator_preco
+1,Essencial ENF COP,Essencial,Enfermaria,Com coparticipação,Regional,0.82
+2,Essencial ENF S/COP,Essencial,Enfermaria,Sem coparticipação,Regional,1.0
+3,Essencial APA COP,Essencial,Apartamento,Com coparticipação,Regional,1.05
+4,Essencial APA S/COP,Essencial,Apartamento,Sem coparticipação,Regional,1.28
+5,Clássico ENF COP,Clássico,Enfermaria,Com coparticipação,Regional,1.107
+6,Clássico ENF S/COP,Clássico,Enfermaria,Sem coparticipação,Regional,1.35
+7,Clássico APA COP,Clássico,Apartamento,Com coparticipação,Regional,1.394
+8,Clássico APA S/COP,Clássico,Apartamento,Sem coparticipação,Regional,1.7
+9,Premium APA COP,Premium,Apartamento,Com coparticipação,Nacional,2.009
+10,Premium APA S/COP,Premium,Apartamento,Sem coparticipação,Nacional,2.45
+11,Executivo APA COP,Executivo,Apartamento,Com coparticipação,Nacional,2.706
+12,Executivo APA S/COP,Executivo,Apartamento,Sem coparticipação,Nacional,3.3
