@@ -1,0 +1,7 @@
+id_canal,canal,tipo_canal
+1,Supermercado,Indireto
+2,Atacarejo,Indireto
+3,Bar e Restaurante,Direto
+4,Conveniência,Direto
+5,Delivery e E-commerce,Digital
+6,Food Service,Direto

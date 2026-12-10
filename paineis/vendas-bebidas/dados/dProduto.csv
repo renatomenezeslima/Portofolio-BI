@@ -1,0 +1,34 @@
+id_produto,sku,produto,marca,categoria,zero_acucar,embalagem,litros_unidade,preco_lista,custo_unitario
+1,SKU-001,Rubra Cola Lata 350ml,Rubra Cola,Cola,Não,Lata 350ml,0.35,2.67,1.45
+2,SKU-002,Rubra Cola PET 600ml,Rubra Cola,Cola,Não,PET 600ml,0.6,3.84,1.85
+3,SKU-003,Rubra Cola PET 2L,Rubra Cola,Cola,Não,PET 2L,2.0,9.52,4.83
+4,SKU-004,Rubra Cola Vidro Retornável 1L,Rubra Cola,Cola,Não,Vidro Retornável 1L,1.0,4.27,2.14
+5,SKU-005,Rubra Cola Lata 220ml,Rubra Cola,Cola,Não,Lata 220ml,0.22,1.88,1.04
+6,SKU-006,Rubra Cola Zero Lata 350ml,Rubra Cola Zero,Cola,Sim,Lata 350ml,0.35,2.76,1.51
+7,SKU-007,Rubra Cola Zero PET 600ml,Rubra Cola Zero,Cola,Sim,PET 600ml,0.6,3.97,2.26
+8,SKU-008,Rubra Cola Zero PET 2L,Rubra Cola Zero,Cola,Sim,PET 2L,2.0,9.83,4.8
+9,SKU-009,Rubra Cola Zero Vidro Retornável 1L,Rubra Cola Zero,Cola,Sim,Vidro Retornável 1L,1.0,4.41,2.3
+10,SKU-010,Rubra Cola Zero Lata 220ml,Rubra Cola Zero,Cola,Sim,Lata 220ml,0.22,1.94,0.94
+11,SKU-011,Guaraná Tropical Lata 350ml,Guaraná Tropical,Guaraná,Não,Lata 350ml,0.35,2.36,1.18
+12,SKU-012,Guaraná Tropical PET 600ml,Guaraná Tropical,Guaraná,Não,PET 600ml,0.6,3.4,1.8
+13,SKU-013,Guaraná Tropical PET 2L,Guaraná Tropical,Guaraná,Não,PET 2L,2.0,8.42,4.06
+14,SKU-014,Guaraná Tropical Vidro Retornável 1L,Guaraná Tropical,Guaraná,Não,Vidro Retornável 1L,1.0,3.78,1.89
+15,SKU-015,Guaraná Tropical Lata 220ml,Guaraná Tropical,Guaraná,Não,Lata 220ml,0.22,1.66,0.9
+16,SKU-016,Laranja Sol Lata 350ml,Laranja Sol,Laranja,Não,Lata 350ml,0.35,2.32,1.24
+17,SKU-017,Laranja Sol PET 600ml,Laranja Sol,Laranja,Não,PET 600ml,0.6,3.34,1.68
+18,SKU-018,Laranja Sol PET 2L,Laranja Sol,Laranja,Não,PET 2L,2.0,8.27,4.46
+19,SKU-019,Laranja Sol Vidro Retornável 1L,Laranja Sol,Laranja,Não,Vidro Retornável 1L,1.0,3.71,2.08
+20,SKU-020,Laranja Sol Lata 220ml,Laranja Sol,Laranja,Não,Lata 220ml,0.22,1.63,0.78
+21,SKU-021,Limão Fresh Lata 350ml,Limão Fresh,Limão,Não,Lata 350ml,0.35,2.32,1.3
+22,SKU-022,Limão Fresh PET 600ml,Limão Fresh,Limão,Não,PET 600ml,0.6,3.34,1.84
+23,SKU-023,Limão Fresh PET 2L,Limão Fresh,Limão,Não,PET 2L,2.0,8.27,4.25
+24,SKU-024,Limão Fresh Vidro Retornável 1L,Limão Fresh,Limão,Não,Vidro Retornável 1L,1.0,3.71,1.84
+25,SKU-025,Limão Fresh Lata 220ml,Limão Fresh,Limão,Não,Lata 220ml,0.22,1.63,0.94
+26,SKU-026,Água Pura PET 600ml,Água Pura,Água,Sim,PET 600ml,0.6,1.83,0.94
+27,SKU-027,Água Pura PET 2L,Água Pura,Água,Sim,PET 2L,2.0,4.52,2.21
+28,SKU-028,Chá Gelado Rubra Lata 350ml,Chá Gelado Rubra,Chá,Não,Lata 350ml,0.35,3.41,1.67
+29,SKU-029,Chá Gelado Rubra PET 600ml,Chá Gelado Rubra,Chá,Não,PET 600ml,0.6,4.91,2.77
+30,SKU-030,Volt Energy Lata 350ml,Volt Energy,Energético,Não,Lata 350ml,0.35,9.19,4.97
+31,SKU-031,Volt Energy Lata 220ml,Volt Energy,Energético,Não,Lata 220ml,0.22,6.47,3.63
+32,SKU-032,Isotônico Fôlego Lata 350ml,Isotônico Fôlego,Isotônico,Não,Lata 350ml,0.35,4.2,2.32
+33,SKU-033,Isotônico Fôlego PET 600ml,Isotônico Fôlego,Isotônico,Não,PET 600ml,0.6,6.05,3.23

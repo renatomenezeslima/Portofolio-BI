@@ -47,6 +47,19 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat"/></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="paineis/vendas-bebidas/README.md"><img src="paineis/vendas-bebidas/img/01-visao-executiva.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
+      <h3>🥤 <a href="paineis/vendas-bebidas/README.md">Dashboard Comercial | Rubra Bebidas</a></h3>
+      <p>Projeto autoral com dados fictícios: receita, meta, margem, mix zero açúcar, embalagens, canais e sazonalidade. Inclui base em CSV, script Python, modelo estrela e medidas DAX.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br/><br/><br/>
+      <h3>🚧 Próximo painel</h3>
+      <p><i>Em breve</i></p>
+    </td>
+  </tr>
 </table>
 
 ---
