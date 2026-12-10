@@ -1,0 +1,9 @@
+id_area,area,diretoria
+1,Operações,Operações
+2,Logística,Operações
+3,Comercial,Comercial
+4,Atendimento,Comercial
+5,Administrativo,Corporativo
+6,Financeiro,Corporativo
+7,Tecnologia,Corporativo
+8,Recursos Humanos,Corporativo

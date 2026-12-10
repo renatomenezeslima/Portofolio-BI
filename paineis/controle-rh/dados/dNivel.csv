@@ -1,0 +1,7 @@
+id_nivel,nivel,ordem,lideranca
+1,Operacional,1,Não
+2,Técnico,2,Não
+3,Analista,3,Não
+4,Coordenação,4,Sim
+5,Gerência,5,Sim
+6,Diretoria,6,Sim

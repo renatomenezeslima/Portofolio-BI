@@ -1,0 +1,8 @@
+indicador,meta,regra
+Turnover mensal,0.018,menor é melhor
+Turnover anualizado,0.2,menor é melhor
+Absenteísmo,0.03,menor é melhor
+Turnover precoce (até 90 dias),0.25,menor é melhor
+Horas de treinamento per capita (ano),20,maior é melhor
+Dias para contratar,30,menor é melhor
+Mulheres na liderança,0.4,maior é melhor
