@@ -20,7 +20,7 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
 
 <div align="center">
 
-<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
+<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-5%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
 <a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-4%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
@@ -55,6 +55,15 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p>Velocímetro de cumprimento que reage aos filtros, 10 KPIs estratégicos, evolução da taxa de congestionamento, ranking de unidades, Metas Nacionais do CNJ e farol por indicador.</p>
       <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/Metas%20CNJ-0B5D3F?style=flat"/> <img src="https://img.shields.io/badge/Farol-F57C00?style=flat"/></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="paineis/produtividade-juridica/README.md"><img src="paineis/produtividade-juridica/img/01-visao-geral.png" width="100%" alt="Painel de Produtividade Jurídica"/></a>
+      <h3>⚖️ <a href="paineis/produtividade-juridica/README.md">Produtividade Jurídica | Órgão Público</a></h3>
+      <p>Projetos de sentença por assessor, unidade e comarca: KPIs com set analysis, evolução mensal com botões de ano, rankings com medalhas e dicionário de regras dentro do app.</p>
+      <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/Set%20Analysis-123B6B?style=flat"/> <img src="https://img.shields.io/badge/Ranking-1F5FA8?style=flat"/></p>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
