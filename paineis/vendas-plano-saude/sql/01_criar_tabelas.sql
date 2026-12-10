@@ -1,10 +1,10 @@
 -- =====================================================================
--- Dashboard Comercial | Vendas de Planos de Saúde (VidaPlena Saúde)
+-- Dashboard Comercial | Vendas de Planos de Saúde (A2 Corretora Prime)
 -- 01 - Criação do schema e das tabelas (PostgreSQL)
 -- =====================================================================
-DROP SCHEMA IF EXISTS vidaplena CASCADE;
-CREATE SCHEMA vidaplena;
-SET search_path TO vidaplena;
+DROP SCHEMA IF EXISTS a2prime CASCADE;
+CREATE SCHEMA a2prime;
+SET search_path TO a2prime;
 
 -- ---------- Dimensões ----------
 CREATE TABLE d_calendario (

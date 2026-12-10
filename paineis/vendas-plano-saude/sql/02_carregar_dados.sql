@@ -3,7 +3,7 @@
 -- psql:   psql -d seu_banco -f sql/02_carregar_dados.sql  (na pasta do projeto)
 -- DBeaver: botão direito na tabela > Importar dados > CSV (vírgula, cabeçalho, UTF-8)
 -- =====================================================================
-SET search_path TO vidaplena;
+SET search_path TO a2prime;
 
 \copy d_calendario   FROM 'dados/dCalendario.csv'   WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 \copy d_canal        FROM 'dados/dCanal.csv'        WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')

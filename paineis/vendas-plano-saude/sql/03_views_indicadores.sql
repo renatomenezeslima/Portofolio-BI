@@ -2,7 +2,7 @@
 -- 03 - Views com os indicadores do dashboard
 -- Período de análise: Jan a Nov de 2026, comparado com Jan a Nov de 2025.
 -- =====================================================================
-SET search_path TO vidaplena;
+SET search_path TO a2prime;
 
 -- Base analítica: contratos com todas as dimensões
 CREATE OR REPLACE VIEW vw_contratos AS

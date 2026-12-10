@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🩺 Dashboard Comercial | Vendas de Planos de Saúde
+# 🩺 Vendas de Planos de Saúde | A2 Corretora Prime
 
-**VidaPlena Saúde · metas, rankings, funil de vendas, perfil das vidas, canais e regiões**
+**A2 Corretora Prime · metas, rankings, funil de vendas, perfil das vidas, canais e regiões**
 
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
@@ -15,9 +15,15 @@
 
 ---
 
+## 🎨 Identidade visual
+
+Paleta **lilás e dourado sobre fundo branco**: roxo `#4B2E83` (menu e destaques), lilás `#6E4BB5` e `#A98BDB` (séries e barras), dourado `#C9A227` (meta, contratos fechados e 1º lugar) e fundo `#F7F5FB`. Verde, amarelo e vermelho ficam só no farol das metas.
+
+---
+
 ## 🎯 Contexto
 
-A **VidaPlena Saúde** é uma operadora de planos de saúde com atuação na Paraíba, em expansão para o Rio Grande do Norte e Pernambuco. A diretoria comercial vende por **quatro canais** (corretoras, equipe própria, digital e administradoras de benefícios) e em **quatro modalidades** (individual/familiar, PME, empresarial e coletivo por adesão).
+A **A2 Corretora Prime** é uma corretora de planos de saúde com atuação na Paraíba, em expansão para o Rio Grande do Norte e Pernambuco. Ela comercializa planos de quatro linhas (Essencial, Clássico, Premium e Executivo) por **quatro canais** (rede de parceiros, equipe própria, digital e administradoras de benefícios) e em **quatro modalidades** (individual/familiar, PME, empresarial e coletivo por adesão).
 
 ### Perguntas que o dashboard responde
 
@@ -258,13 +264,13 @@ Texto YoY =
 | **Farol** | 🟢 ≥ 100% · 🟡 90% a 99,9% · 🔴 < 90% |
 | **Cancelamento precoce** | Contrato cancelado em até 90 dias depois da venda |
 | **Conversão** | Contratos fechados ÷ leads recebidos no mesmo mês e canal |
-| **Comissão** | Corretoras e administradoras recebem 1,8× a primeira mensalidade. Equipe própria e digital, 0,6× |
+| **Comissão** | Rede de parceiros e administradoras recebem 1,8× a primeira mensalidade. Equipe própria e digital, 0,6× |
 
 ---
 
 ## 🗄️ Camada SQL (PostgreSQL)
 
-Os dados ficam em um banco **PostgreSQL** (schema `vidaplena`). Os números das telas saem das **views SQL** abaixo, que o Power BI lê direto do banco.
+Os dados ficam em um banco **PostgreSQL** (schema `a2prime`). Os números das telas saem das **views SQL** abaixo, que o Power BI lê direto do banco.
 
 | Arquivo | O que faz |
 |---|---|
@@ -303,8 +309,8 @@ Os dados ficam em um banco **PostgreSQL** (schema `vidaplena`). Os números das 
    psql -d seu_banco -f sql/03_views_indicadores.sql
    ```
    No **DBeaver**, abra cada arquivo e execute com **Alt + X**. Para a carga, use **botão direito na tabela → Importar dados → CSV**.
-3. Confira os resultados: `SELECT * FROM vidaplena.vw_kpis;`
-4. No **Power BI**: *Obter dados → Banco de dados PostgreSQL*, selecione as tabelas do schema `vidaplena`, monte os relacionamentos do modelo, marque a tabela de calendário como **tabela de datas** e cole as medidas DAX.
+3. Confira os resultados: `SELECT * FROM a2prime.vw_kpis;`
+4. No **Power BI**: *Obter dados → Banco de dados PostgreSQL*, selecione as tabelas do schema `a2prime`, monte os relacionamentos do modelo, marque a tabela de calendário como **tabela de datas** e cole as medidas DAX.
 
 ---
 
