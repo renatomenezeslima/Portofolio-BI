@@ -26,10 +26,11 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p>Inventário de ativos de TI cruzado com a base de RH: idade do parque, máquinas ociosas, uso de disco, sistemas operacionais e mapa por município.</p>
       <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/ETL-FF6F00?style=flat"/> <img src="https://img.shields.io/badge/Snapshot-6A1B9A?style=flat"/></p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <br/><br/><br/>
-      <h3>🚧 Próximo painel</h3>
-      <p><i>Em breve</i></p>
+    <td width="50%" valign="top">
+      <a href="paineis/inspecao-unidades/README.md"><img src="paineis/inspecao-unidades/img/01-visao-geral.png" width="100%" alt="Painel Inspeção de Unidades Judiciárias"/></a>
+      <h3>⚖️ <a href="paineis/inspecao-unidades/README.md">Inspeção de Unidades Judiciárias | Órgão Público</a></h3>
+      <p>Indicadores de acervo e produtividade para inspeção, com comparação entre fotografias, drill-down até o registro e página de governança das fontes de dados.</p>
+      <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/Snapshot-6A1B9A?style=flat"/> <img src="https://img.shields.io/badge/Governan%C3%A7a-2E7D32?style=flat"/></p>
     </td>
   </tr>
 </table>
@@ -46,7 +47,7 @@ Cada painel tem uma página própria com:
 4. **Regras dos indicadores.**
 5. **Destaques técnicos:** modelagem, ETL e fórmulas.
 
-> 🔒 Os painéis foram feitos com dados reais de trabalho. Por isso, nomes, logotipos e informações sensíveis foram removidos das imagens.
+> 🔒 Os painéis foram feitos com dados reais de trabalho. Por isso, nomes, logotipos e informações sensíveis foram removidos das imagens, e alguns painéis são exibidos com **números fictícios**.
 
 ---
 
