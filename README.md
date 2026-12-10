@@ -33,6 +33,19 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
       <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/Snapshot-6A1B9A?style=flat"/> <img src="https://img.shields.io/badge/Governan%C3%A7a-2E7D32?style=flat"/></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="paineis/sustentabilidade/README.md"><img src="paineis/sustentabilidade/img/01-dashboard-papel.png" width="100%" alt="Painel de Sustentabilidade"/></a>
+      <h3>🌱 <a href="paineis/sustentabilidade/README.md">Painel de Sustentabilidade | Órgão Público</a></h3>
+      <p>Gestão de consumo e custos do Plano de Logística Sustentável: papel, água, energia, telefonia, resíduos e mais, com meta, variação e séries mensal e anual.</p>
+      <p><img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/> <img src="https://img.shields.io/badge/ESG-2E7D32?style=flat"/> <img src="https://img.shields.io/badge/Metas-F57C00?style=flat"/></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br/><br/><br/>
+      <h3>🚧 Próximo painel</h3>
+      <p><i>Em breve</i></p>
+    </td>
+  </tr>
 </table>
 
 ---
