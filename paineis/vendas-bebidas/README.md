@@ -1,18 +1,18 @@
 <div align="center">
 
-# 🥤 Dashboard Comercial | Rubra Bebidas (projeto fictício)
+# 🥤 Dashboard Comercial | Rubra Bebidas
 
 **Análise de vendas de uma indústria de bebidas: receita, volume, margem, metas, produtos, embalagens, canais e regiões**
 
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=for-the-badge&logo=databricks&logoColor=white"/>
 
 </div>
 
-> ⚠️ **Projeto de portfólio com dados 100% fictícios.** A **Rubra Bebidas**, suas marcas e seus números foram inventados. A paleta de cores (vermelho, preto, branco e creme) foi **inspirada** no visual das grandes marcas de refrigerante, sem usar nenhuma marca ou logotipo real.
+> A **Rubra Bebidas** e suas marcas são fictícias. A paleta de cores (vermelho, preto, branco e creme) foi **inspirada** no visual das grandes marcas de refrigerante, sem usar nenhuma marca ou logotipo real.
 
 ---
 
@@ -101,7 +101,7 @@ A Rubra Bebidas vende refrigerantes, água, chá, energético e isotônico em to
                  └─────────────┘
 ```
 
-### 📁 Arquivos da base ([`dados/`](dados/))
+### 📁 Tabelas ([`dados/`](dados/))
 
 | Tabela | Linhas | Descrição |
 |---|---:|---|
@@ -194,19 +194,48 @@ Seta YoY =
 
 ---
 
+## 🗄️ Camada SQL (PostgreSQL)
+
+Os dados ficam em um banco **PostgreSQL** (schema `rubra`). Os números das telas saem das **views SQL** abaixo, que o Power BI lê direto do banco.
+
+| Arquivo | O que faz |
+|---|---|
+| [`sql/01_criar_tabelas.sql`](sql/01_criar_tabelas.sql) | Cria o schema, as tabelas com chaves primárias e estrangeiras e os índices |
+| [`sql/02_carregar_dados.sql`](sql/02_carregar_dados.sql) | Carrega os CSVs da pasta `dados/` e confere a quantidade de linhas |
+| [`sql/03_views_indicadores.sql`](sql/03_views_indicadores.sql) | Cria as views com os indicadores de cada visual |
+
+### Views criadas
+
+| View | Indicador |
+|---|---|
+| `vw_vendas` | Base: vendas unidas a calendário, produto, cliente, região e canal |
+| `vw_kpis` | Receita, volume, margem, pedidos, ticket, clientes, desconto, preço/litro, mix zero, crescimento e % da meta |
+| `vw_receita_mensal` | Receita mensal 2026 × meta × 2025 |
+| `vw_categoria` | Receita e participação por categoria |
+| `vw_ranking_sku` | Ranking de SKUs com crescimento |
+| `vw_regiao` | Receita, crescimento, margem e atingimento da meta por região |
+| `vw_ranking_uf` | Top 12 estados |
+| `vw_canal` | Receita, crescimento, margem e desconto por canal |
+| `vw_embalagem` | Receita, participação e preço por litro por embalagem |
+| `vw_mix_zero_trimestre` | % de zero açúcar por trimestre |
+| `vw_sazonalidade` | Índice de sazonalidade por região e mês |
+
+**Recursos de SQL usados:** CTEs (`WITH`), funções de janela (`RANK`, `DENSE_RANK`, `LAG`, `SUM() OVER`), `FILTER` em agregações, `CASE WHEN`, `GROUPING SETS` / `ROLLUP`, `LATERAL` e views em camadas (uma view base com os `JOIN`s e as views de indicador por cima dela).
+
+---
+
 ## 🔁 Como reproduzir
 
-```bash
-# 1. gerar a base fictícia (semente fixa: sempre gera os mesmos dados)
-python scripts/gerar_dados.py
-
-# 2. conferir os números usados nas telas
-python scripts/agregar.py
-```
-
-3. No **Power BI**, importe os CSVs da pasta `dados/`, crie os relacionamentos do modelo acima, marque `dCalendario` como **tabela de datas** e cole as medidas DAX.
-
-> As telas foram prototipadas em alta fidelidade a partir da base gerada. Todos os números das imagens saem dos CSVs desta pasta.
+1. Crie um banco no PostgreSQL (pelo DBeaver ou pelo pgAdmin).
+2. Rode os scripts na ordem, a partir da pasta do projeto:
+   ```bash
+   psql -d seu_banco -f sql/01_criar_tabelas.sql
+   psql -d seu_banco -f sql/02_carregar_dados.sql
+   psql -d seu_banco -f sql/03_views_indicadores.sql
+   ```
+   No **DBeaver**, abra cada arquivo e execute com **Alt + X**. Para a carga, use **botão direito na tabela → Importar dados → CSV**.
+3. Confira os resultados: `SELECT * FROM rubra.vw_kpis;`
+4. No **Power BI**: *Obter dados → Banco de dados PostgreSQL*, selecione as tabelas do schema `rubra`, monte os relacionamentos do modelo, marque a tabela de calendário como **tabela de datas** e cole as medidas DAX.
 
 ---
 

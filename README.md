@@ -65,8 +65,8 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
     <td width="50%" valign="top">
       <a href="paineis/vendas-bebidas/README.md"><img src="paineis/vendas-bebidas/img/01-visao-executiva.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
       <h3>🥤 <a href="paineis/vendas-bebidas/README.md">Dashboard Comercial | Rubra Bebidas</a></h3>
-      <p>Projeto autoral com dados fictícios: receita, meta, margem, mix zero açúcar, embalagens, canais e sazonalidade. Inclui base em CSV, script Python, modelo estrela e medidas DAX.</p>
-      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/></p>
+      <p>Receita, meta, margem, mix zero açúcar, embalagens, canais e sazonalidade. Inclui banco PostgreSQL com views SQL, modelo estrela e medidas DAX.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/></p>
     </td>
     <td width="50%" valign="top">
       <a href="paineis/gestao-a-vista-seguradora/README.md"><img src="paineis/gestao-a-vista-seguradora/img/03-indicadores-financeiros.png" width="100%" alt="Gestão à Vista - Seguradora"/></a>
@@ -79,8 +79,8 @@ Painéis e projetos que desenvolvi em **Qlik Sense** e **Power BI**: do tratamen
     <td width="50%" valign="top">
       <a href="paineis/vendas-plano-saude/README.md"><img src="paineis/vendas-plano-saude/img/01-visao-comercial.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
       <h3>🩺 <a href="paineis/vendas-plano-saude/README.md">Vendas de Planos de Saúde | VidaPlena</a></h3>
-      <p>Metas e ranking de vendedores, pódio, funil comercial, pirâmide etária das vidas, ticket por faixa ANS, canais, cidades e cancelamento precoce. Com modelo estrela e mais de 40 medidas DAX.</p>
-      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/></p>
+      <p>Metas e ranking de vendedores, pódio, funil comercial, pirâmide etária das vidas, ticket por faixa ANS, canais, cidades e cancelamento precoce. Com views SQL no PostgreSQL, modelo estrela e mais de 40 medidas DAX.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/></p>
     </td>
     <td width="50%" valign="top">
       <a href="paineis/controle-rh/README.md"><img src="paineis/controle-rh/img/01-visao-geral-do-quadro.png" width="100%" alt="Painel de Controle de RH"/></a>

@@ -6,13 +6,12 @@
 
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=for-the-badge&logo=databricks&logoColor=white"/>
 
 </div>
 
-> Projeto autoral de portfólio, com base simulada criada para o estudo de caso.
 
 ---
 
@@ -263,14 +262,49 @@ Texto YoY =
 
 ---
 
+## 🗄️ Camada SQL (PostgreSQL)
+
+Os dados ficam em um banco **PostgreSQL** (schema `vidaplena`). Os números das telas saem das **views SQL** abaixo, que o Power BI lê direto do banco.
+
+| Arquivo | O que faz |
+|---|---|
+| [`sql/01_criar_tabelas.sql`](sql/01_criar_tabelas.sql) | Cria o schema, as tabelas com chaves primárias e estrangeiras e os índices |
+| [`sql/02_carregar_dados.sql`](sql/02_carregar_dados.sql) | Carrega os CSVs da pasta `dados/` e confere a quantidade de linhas |
+| [`sql/03_views_indicadores.sql`](sql/03_views_indicadores.sql) | Cria as views com os indicadores de cada visual |
+
+### Views criadas
+
+| View | Indicador |
+|---|---|
+| `vw_contratos` | Base: contratos unidos a todas as dimensões |
+| `vw_kpis` | Mensalidade, receita anualizada, vidas, contratos, ticket, % das metas, conversão e cancelamento |
+| `vw_mensal` | Mensalidade mensal × meta × 2025 e % acumulado da meta |
+| `vw_ranking_vendedores` | Ranking com meta, % da meta, farol e medalha |
+| `vw_equipes` | Realizado × meta por equipe (mensalidade e vidas) |
+| `vw_funil` | Etapas do funil e conversões por canal, com total (`ROLLUP`) |
+| `vw_canais` | Mensalidade, crescimento e comissão por canal |
+| `vw_modalidade` | Participação e cancelamento em 90 dias por modalidade |
+| `vw_produtos` | Linha × acomodação com subtotal (`GROUPING SETS`) |
+| `vw_piramide` | Vidas por faixa da ANS e sexo, e ticket por faixa |
+| `vw_cidades` | Ranking de cidades com crescimento |
+| `vw_vidas_regional_mes` | Mapa de calor de vidas por regional e mês |
+
+**Recursos de SQL usados:** CTEs (`WITH`), funções de janela (`RANK`, `DENSE_RANK`, `LAG`, `SUM() OVER`), `FILTER` em agregações, `CASE WHEN`, `GROUPING SETS` / `ROLLUP`, `LATERAL` e views em camadas (uma view base com os `JOIN`s e as views de indicador por cima dela).
+
+---
+
 ## 🔁 Como reproduzir
 
-```bash
-python scripts/gerar_dados.py      # gera os CSVs (semente fixa)
-python scripts/agregar.py          # confere os números das telas (resumo_indicadores.json)
-```
-
-No **Power BI**: importe os CSVs da pasta `dados/`, crie os relacionamentos do modelo, marque `dCalendario` como tabela de datas, crie um parâmetro de campo **Top N** e cole as medidas DAX.
+1. Crie um banco no PostgreSQL (pelo DBeaver ou pelo pgAdmin).
+2. Rode os scripts na ordem, a partir da pasta do projeto:
+   ```bash
+   psql -d seu_banco -f sql/01_criar_tabelas.sql
+   psql -d seu_banco -f sql/02_carregar_dados.sql
+   psql -d seu_banco -f sql/03_views_indicadores.sql
+   ```
+   No **DBeaver**, abra cada arquivo e execute com **Alt + X**. Para a carga, use **botão direito na tabela → Importar dados → CSV**.
+3. Confira os resultados: `SELECT * FROM vidaplena.vw_kpis;`
+4. No **Power BI**: *Obter dados → Banco de dados PostgreSQL*, selecione as tabelas do schema `vidaplena`, monte os relacionamentos do modelo, marque a tabela de calendário como **tabela de datas** e cole as medidas DAX.
 
 ---
 
